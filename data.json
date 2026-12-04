@@ -1,6 +1,6 @@
 {
-  "version": 1790307383500,
-  "adminKeyHash": "f147d366",
+  "version": 1796382672685,
+  "adminKeyHash": "",
   "recipes": [
     {
       "id": "lvdousha",
@@ -178,7 +178,12 @@
       "id": "e_mtjc98ssb18",
       "name": "谭晓红",
       "disabled": false
+    },
+    {
+      "id": "e_mx8vtv3hn77",
+      "name": "陈煜翔",
+      "disabled": false
     }
   ],
-  "publishedAt": "2026-09-25T03:36:23.500Z"
+  "publishedAt": "2026-12-04T11:11:12.685Z"
 }
