@@ -1,6 +1,6 @@
 {
-  "version": 1796384036097,
-  "adminKeyHash": "",
+  "version": 1796390183042,
+  "adminKeyHash": "aeaa33a8",
   "recipes": [
     {
       "id": "lvdousha",
@@ -112,23 +112,23 @@
       "ingredients": [
         {
           "name": "琥珀红茶",
-          "amount": 50
+          "amount": 3
         },
         {
           "name": "90℃开水",
-          "amount": 3300
+          "amount": 183
         },
         {
           "name": "植脂末",
-          "amount": 450
+          "amount": 25
         },
         {
           "name": "杯数",
-          "amount": 18
+          "amount": 1
         },
         {
           "name": "果糖",
-          "amount": 540
+          "amount": 30
         }
       ]
     },
@@ -189,5 +189,5 @@
       "disabled": false
     }
   ],
-  "publishedAt": "2026-12-04T11:33:56.097Z"
+  "publishedAt": "2026-12-04T13:16:23.042Z"
 }
