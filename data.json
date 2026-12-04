@@ -1,5 +1,5 @@
 {
-  "version": 1796382672685,
+  "version": 1796384036097,
   "adminKeyHash": "",
   "recipes": [
     {
@@ -125,6 +125,10 @@
         {
           "name": "杯数",
           "amount": 18
+        },
+        {
+          "name": "果糖",
+          "amount": 540
         }
       ]
     },
@@ -185,5 +189,5 @@
       "disabled": false
     }
   ],
-  "publishedAt": "2026-12-04T11:11:12.685Z"
+  "publishedAt": "2026-12-04T11:33:56.097Z"
 }
