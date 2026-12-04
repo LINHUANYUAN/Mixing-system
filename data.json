@@ -1,5 +1,5 @@
 {
-  "version": 1796390183042,
+  "version": 1796390302236,
   "adminKeyHash": "aeaa33a8",
   "recipes": [
     {
@@ -112,23 +112,23 @@
       "ingredients": [
         {
           "name": "琥珀红茶",
-          "amount": 3
+          "amount": 30
         },
         {
           "name": "90℃开水",
-          "amount": 183
+          "amount": 1830
         },
         {
           "name": "植脂末",
-          "amount": 25
-        },
-        {
-          "name": "杯数",
-          "amount": 1
+          "amount": 250
         },
         {
           "name": "果糖",
-          "amount": 30
+          "amount": 300
+        },
+        {
+          "name": "杯数",
+          "amount": 10
         }
       ]
     },
@@ -189,5 +189,5 @@
       "disabled": false
     }
   ],
-  "publishedAt": "2026-12-04T13:16:23.042Z"
+  "publishedAt": "2026-12-04T13:18:22.236Z"
 }
