@@ -1,5 +1,5 @@
 {
-  "version": 1796448079309,
+  "version": 1796448170273,
   "adminKeyHash": "aeaa33a8",
   "recipes": [
     {
@@ -187,6 +187,10 @@
         {
           "name": "开水",
           "amount": 400
+        },
+        {
+          "name": "杯数",
+          "amount": 2
         }
       ]
     }
@@ -206,7 +210,12 @@
       "id": "e_mx8vtv3hn77",
       "name": "陈煜翔",
       "disabled": false
+    },
+    {
+      "id": "e_mx9yt7kflq3",
+      "name": "叶君豪",
+      "disabled": false
     }
   ],
-  "publishedAt": "2026-12-05T05:21:19.309Z"
+  "publishedAt": "2026-12-05T05:22:50.273Z"
 }
