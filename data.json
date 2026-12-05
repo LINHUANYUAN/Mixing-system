@@ -1,5 +1,5 @@
 {
-  "version": 1796390302236,
+  "version": 1796448079309,
   "adminKeyHash": "aeaa33a8",
   "recipes": [
     {
@@ -170,6 +170,25 @@
           "amount": 3800
         }
       ]
+    },
+    {
+      "id": "r_mx9ysovo_ppdmv",
+      "name": "红糖珍珠麻薯",
+      "builtin": false,
+      "ingredients": [
+        {
+          "name": "麻薯粉",
+          "amount": 100
+        },
+        {
+          "name": "糖",
+          "amount": 10
+        },
+        {
+          "name": "开水",
+          "amount": 400
+        }
+      ]
     }
   ],
   "employees": [
@@ -189,5 +208,5 @@
       "disabled": false
     }
   ],
-  "publishedAt": "2026-12-04T13:18:22.236Z"
+  "publishedAt": "2026-12-05T05:21:19.309Z"
 }
